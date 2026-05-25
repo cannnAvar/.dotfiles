@@ -1,4 +1,5 @@
-@import "../../.cache/hellwal/waybar-colors.css";
+@import 'colors.css';
+
 * {
     border: none;
     border-radius: 0;
@@ -6,11 +7,11 @@
     background-color: transparent;
     font-size: 1rem;
 }
-
 window#waybar {
-    color: @foreground;
+    color: @primary;
     transition-property: background-color;
     transition-duration: .5s;
+    margin: 0 4px 0 4px;
 }
 
 window#waybar.hidden {
@@ -39,27 +40,32 @@ button:hover {
 
 
 #workspaces {
+    margin: 0 4px 0 4px;
     background-color: @background;
-    margin: 0 4px;
 }
 
 #workspaces button {
     padding: 0 5px;
     background-color: transparent;
-    color: @foreground;
+    color: @primary;
 }
 
 #workspaces button:hover {
-    background: rgba(0, 0, 0, 0.2);
-    color: #64727D;
+    background: @on_secondary;
+    color: @primary;
 }
 
 #workspaces button.focused, 
 #workspaces button.active {
-    background-color: @foreground;
-    color: @background;
+    background-color: @on_primary;
+    color: @primary;
 }
 
+
+#clock
+{
+    margin: 0 4px 0 0;    
+}
 
 #clock,
 #battery,
@@ -67,28 +73,30 @@ button:hover {
 #backlight,
 #network,
 #pulseaudio,
+#memory,
 #tray {
     padding: 0 10px;
     background-color: @background;
 
 }
 
+
 #tray menu {
     background-color: @background; /* @background-color yerine @background kullanıldı */
-    color: @foreground;
+    color: @primary;
     padding: 5px; /* Menünün kenarlarına biraz boşluk ekler */
     border-radius: 5px; /* İsteğe bağlı: Köşeleri yuvarlatır */
 }
 
 /* Menü içindeki öğelerin görünürlüğü için ek stil gerekebilir */
 #tray menu item {
-    color: @foreground;
+    color: @primary;
     padding: 2px 5px;
 }
 
 #tray menu item:hover {
-    background-color: @foreground;
-    color: @background;
+    background-color: @background; 
+    color: @primary;
 }
 #tray > .passive {
     -gtk-icon-effect: dim;
@@ -96,6 +104,16 @@ button:hover {
 
 #tray > .needs-attention {
     -gtk-icon-effect: highlight;
-    background-color: #eb4d4b;
+    background-color: @secondary;
 }
 
+menu {
+    /* border-radius: 15px; */
+    background: @background;
+    color: @primary;
+}
+/*
+menuitem {
+    border-radius: 15px;
+}
+*/

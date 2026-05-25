@@ -1,3 +1,3 @@
 killall waybar
 
-waybar -c ~/.config/waybar/config.jsonc -s ~/.config/waybar/style.css & disown
+waybar -c ~/.config/waybar/config.jsonc -s ~/.config/waybar/style.css &>/dev/null & disown
