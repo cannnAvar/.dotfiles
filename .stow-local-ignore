@@ -2,7 +2,6 @@
 misc
 LICENSE
 ^/.*\.org
-README.MD
 ly
-hyprland
-waybar
+^/README.*
+wallpaper.sh
