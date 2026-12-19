@@ -41,7 +41,7 @@ hl.device({
 -- Set programs that you use
 local terminal    = "alacritty"
 local fileManager = "nautilus"
-local menu        = "wofi --show drun"
+local menu        = "rofi -show drun"
 
 
 

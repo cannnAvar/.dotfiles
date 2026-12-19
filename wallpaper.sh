@@ -1,7 +1,6 @@
 #!/usr/bin/sh
 
-
-swww img $@
-hellwal -i $@
-.config/waybar/launch.sh
+matugen image $@
+awww img $@
+~/.config/waybar/launch.sh
 

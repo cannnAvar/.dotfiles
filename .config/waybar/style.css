@@ -34,6 +34,10 @@ button:hover {
     text-shadow: inherit;
 }
 
+#mpris {
+    background-color: @background;
+}
+
 #window {
     background-color: @background;
 }
@@ -74,6 +78,7 @@ button:hover {
 #network,
 #pulseaudio,
 #memory,
+
 #tray {
     padding: 0 10px;
     background-color: @background;

@@ -1,10 +1,23 @@
 {
 	"layer": "top",
-	"modules-left": ["hyprland/workspaces"],
+	"modules-left": ["hyprland/workspaces", "mpris"],
 	"modules-center": ["hyprland/window"],
 	"modules-right": ["tray", "network", "pulseaudio", "memory", "battery", "clock"],
 	"hyprland/window": {
 		"max-length": 50
+	},
+
+	"mpris": {
+		"format": "{player_icon} {dynamic}",
+		"format-paused": "{status_icon} <i>{dynamic}</i>",
+		"player-icons": {
+			"default": "▶",
+			"mpv": "🎵"
+		},
+		"status-icons": {
+			"paused": "⏸"
+		},
+		"ignored-players": ["firefox"]
 	},
 
 	"network": {

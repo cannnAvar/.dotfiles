@@ -1,14 +1,14 @@
 local M = {}
 
-M.primary           = "rgba(f6b2dfee)"
-M.on_primary        = "rgba(4f1e43ee)"
-M.primary_container = "rgba(69355bee)"
-M.secondary         = "rgba(dcbed0ee)"
-M.on_secondary      = "rgba(3e2a38ee)"
-M.surface           = "rgba(181215ee)"
-M.on_surface        = "rgba(ecdfe5ee)"
-M.background        = "rgba(181215ff)"
-M.on_background     = "rgba(ecdfe5ff)"
+M.primary           = "rgba(80d4daee)"
+M.on_primary        = "rgba(003739ee)"
+M.primary_container = "rgba(004f53ee)"
+M.secondary         = "rgba(b1cccdee)"
+M.on_secondary      = "rgba(1b3436ee)"
+M.surface           = "rgba(0e1415ee)"
+M.on_surface        = "rgba(dde4e4ee)"
+M.background        = "rgba(0e1415ff)"
+M.on_background     = "rgba(dde4e4ff)"
 M.error             = "rgba(ffb4abee)"
 
 return M
