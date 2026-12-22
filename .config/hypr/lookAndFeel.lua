@@ -7,18 +7,18 @@ local c = require("colors")
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
 hl.config({
 	general = {
-		gaps_in  = 3,
+		gaps_in  = 6,
 		gaps_out = 6,
 
 		border_size = 2,
 
 		col = {
-			active_border   = { colors = { c.primary, c.secondary, angle = 45 } },
+			active_border   = { colors = { c.primary, c.primary_container}, angle = 45 },
 			inactive_border = c.background,
 		},
 
 		-- Set to true to enable resizing windows by clicking and dragging on borders and gaps
-		resize_on_border = false,
+		resize_on_border = true,
 
 		-- Please see https://wiki.hypr.land/Configuring/Advanced-and-Cool/Tearing/ before you turn this on
 		allow_tearing = false,
@@ -53,4 +53,3 @@ hl.config({
 		enabled = false,
 	},
 })
-

@@ -40,9 +40,9 @@ hl.device({
 
 -- Set programs that you use
 local terminal    = "alacritty"
-local fileManager = "nautilus"
+local fileManager = "bennu"
 local menu        = "rofi -show drun"
-
+local webBrowser  = "librewolf"
 
 
 ---------------------
@@ -53,6 +53,7 @@ local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
 -- Example binds, see https://wiki.hypr.land/Configuring/Basics/Binds/ for more
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
+hl.bind(mainMod .. " + A", hl.dsp.exec_cmd(webBrowser))
 local isCloseWindowBindActivated = true
 local closeWindowBind = hl.bind(mainMod .. " + W", hl.dsp.window.close())
 closeWindowBind:set_enabled(isCloseWindowBindActivated)
@@ -85,8 +86,8 @@ for i = 1, 10 do
 end
 
 -- Example special workspace (scratchpad)
-hl.bind(mainMod .. " + S",         hl.dsp.workspace.toggle_special("magic"))
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
+hl.bind(mainMod .. " + S",         hl.dsp.workspace.toggle_special("yarrak"))
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:yarrak" }))
 
 -- Scroll through existing workspaces with mainMod + scroll
 hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
